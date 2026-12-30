@@ -9,7 +9,7 @@ description = "Model-agnostic Federated Learning framework with Amazon SQS event
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.10"
-authors = [{ name = "Randini_Maliksha", email = "maliksharandini@gmail.com" }]
+authors = [{ name = "Malaka Rodrigo" }]
 keywords = ["federated-learning", "sqs", "machine-learning", "distributed"]
 classifiers = [
     "Development Status :: 4 - Beta",
